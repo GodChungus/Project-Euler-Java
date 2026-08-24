@@ -1,4 +1,4 @@
-public class Main {
+public class Problem7 {
     static boolean isPrime(int n) {
         if (n < 2) return false;
         if (n == 2) return true;
